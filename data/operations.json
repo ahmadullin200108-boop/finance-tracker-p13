@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "expense",
+    "amount": 100.5,
+    "category": "продукты",
+    "date": "2026-12-05",
+    "description": "хлеб"
+  },
+  {
+    "kind": "income",
+    "amount": 1000.0,
+    "category": "стипендия",
+    "date": "2026-12-10",
+    "description": ""
+  }
+]
